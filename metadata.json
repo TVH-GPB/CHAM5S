@@ -1,0 +1,5 @@
+{
+  "name": "Human Resource Management System",
+  "description": "A web application for managing employee information, documents, and reports. It features a dashboard for quick insights, a comprehensive employee database, and reporting functionalities.",
+  "requestFramePermissions": []
+}
